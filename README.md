@@ -84,6 +84,50 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 **Abbreviations:** EN = English; ZH = Chinese; AR = Arabic; ES = Spanish.
 
+### Text-based EE Datasets
+
+- **MUC** — [Message Understanding Conference-6: A Brief History](https://aclanthology.org/C96-1079/) (COLING 1996).
+
+- **ACE** — [The Automatic Content Extraction (ACE) Program: Tasks, Data, and Evaluation](https://aclanthology.org/L04-1011/) (LREC 2004).
+
+- **ChFinAnn** — [Doc2EDAG: An End-to-End Document-level Framework for Chinese Financial Event Extraction](https://aclanthology.org/D19-1032/) (EMNLP-IJCNLP 2019). [[Code & Data](https://github.com/dolphin-zs/Doc2EDAG)]
+
+- **RAMS** — [Multi-Sentence Argument Linking](https://aclanthology.org/2020.acl-main.718/) (ACL 2020). [[Dataset](http://nlp.jhu.edu/rams/)]
+
+- **MAVEN** — [MAVEN: A Massive General Domain Event Detection Dataset](https://aclanthology.org/2020.emnlp-main.129/) (EMNLP 2020). [[Code & Data](https://github.com/THU-KEG/MAVEN-dataset)]
+
+- **WikiEvents** — [Document-Level Event Argument Extraction by Conditional Generation](https://aclanthology.org/2021.naacl-main.69/) (NAACL 2021). [[Code & Data](https://github.com/raspberryice/gen-arg)]
+
+- **Chinese Financial EE Dataset** — [A Chinese Fine-grained Financial Event Extraction Dataset](https://doi.org/10.1145/3543873.3587578) (WWW 2023).
+
+- **CFinDEE** — [CFinDEE: A Chinese Fine-Grained Financial Dataset for Document-Level Event Extraction](https://doi.org/10.1145/3589335.3651921) (WWW 2024).
+
+- **CMNEE** — [CMNEE: A Large-Scale Document-Level Event Extraction Dataset Based on Open-Source Chinese Military News](https://github.com/Mzzzhu/CMNEE) (LREC-COLING 2024). [[Code & Data](https://github.com/Mzzzhu/CMNEE)]
+
+- **DEIE** — [DEIE: Benchmarking Document-level Event Information Extraction with a Large-scale Chinese News Dataset](https://github.com/Lilice-r/DEIE) (LREC-COLING 2024). [[Code & Data](https://github.com/Lilice-r/DEIE)]
+
+- **DocFEE** — [A Dataset for Document Level Chinese Financial Event Extraction](https://doi.org/10.1038/s41597-025-05083-9) (Scientific Data 2025).
+
+
+### Multimodal EE Datasets
+
+- **imSitu** — [Situation Recognition: Visual Semantic Role Labeling for Image Understanding](https://arxiv.org/abs/1603.06918) (CVPR 2016). [[Dataset](https://imsitu.org/)]
+
+- **M2E2** — [Cross-media Structured Common Space for Multimedia Event Extraction](https://aclanthology.org/2020.acl-main.230/) (ACL 2020). [[Code & Data](http://blender.cs.illinois.edu/software/m2e2)]
+
+- **VM2E2** — [Joint Multimedia Event Extraction from Video and Article](https://aclanthology.org/2021.findings-emnlp.8/) (Findings of EMNLP 2021).
+
+- **VOA News** — [CLIP-Event: Connecting Text and Images with Event Structures](https://arxiv.org/abs/2201.05078) (CVPR 2022). [[Code & Data](https://github.com/limanling/clip-event)]
+
+- **SpeechEE** — [SpeechEE: A Novel Benchmark for Speech Event Extraction](https://doi.org/10.1145/3664647.3680669) (ACM MM 2024). [[Project](https://SpeechEE.github.io/)]
+
+- **MUIE** — [Recognizing Everything from All Modalities at Once: Grounded Multimodal Universal Information Extraction](https://aclanthology.org/2024.findings-acl.863/) (Findings of ACL 2024). [[Project](https://haofei.vip/MUIE)]
+
+- **CMMEvent** — [Cross-modal Event Extraction via Visual Event Grounding and Semantic Relation Filling](https://doi.org/10.1016/j.ipm.2024.104027) (Information Processing & Management 2025).
+
+- **imSitu-MEE** — [LLaVA-MS-PIT: Multi-Modal Schema-Guided Progressive Instruction Tuning for Multi-Modal Event Extraction](https://ojs.aaai.org/index.php/AAAI/article/download/40770/44731) (AAAI 2026). [[Code & Data](https://github.com/zhanghuiecho/LLaVA-MS-PIT)]
+
+
 ## 🧠 Neural Methods
 
 ### Classification-based Methods

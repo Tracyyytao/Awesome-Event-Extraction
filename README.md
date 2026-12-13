@@ -50,11 +50,39 @@ complex extraction scenarios, and future research directions.
 
 ## 📊 Datasets
 
-### Sentence-Level Datasets
+This section summarizes representative datasets for Event Extraction (EE), covering both text-based and multimodal scenarios.
 
-### Document-Level Datasets
+### Text-based EE Datasets
 
-### Multimodal Datasets
+| Corpus Name | Year | Modality | Event Types | Event Subtypes | Size | Domain | Granularity | Language |
+|---|:---:|---|:---:|:---:|---|---|---|---|
+| MUC-4 | 1992 | Text | 6 | – | 1,700 docs | Terrorism | Document | EN |
+| ACE 2005 | 2006 | Text | 8 | 33 | ≈ 1,800 docs | General | Sentence | EN / ZH / AR |
+| Rich ERE | 2015 | Text | 9 | 38 | 591 docs | General | Document | EN / ZH / ES |
+| TAC-KBP | 2017 | Text | 8 | 18 | 500 docs | General | Document | EN / ZH / ES |
+| ChFinAnn | 2019 | Text | 5 | – | 32,040 docs | Finance | Document | ZH |
+| RAMS | 2020 | Text | – | 139 | 3,993 docs | General | Document | EN |
+| MAVEN | 2020 | Text | 5 | 168 | 4,480 docs | General | Sentence | EN |
+| WikiEvents | 2021 | Text | – | 50 | 246 docs | General | Document | EN |
+| CFinDEE | 2024 | Text | 6 | 22 | 16,372 docs | Finance | Document | ZH |
+| CMNEE | 2024 | Text | 8 | – | 17,000 docs | Military | Document | ZH |
+| DEIE | 2024 | Text | 12 | 64 | 20,000 docs | General | Document | ZH |
+| DocFEE | 2025 | Text | 9 | – | 19,044 docs | Finance | Document | ZH |
+
+### Multimodal EE Datasets
+
+| Corpus Name | Year | Modality | Event Types | Event Subtypes | Size | Domain | Granularity | Language |
+|---|:---:|---|:---:|:---:|---|---|---|---|
+| imSitu | 2016 | Image | 504 | – | 126,102 images | General | – | EN |
+| M2E2 | 2020 | Text+Image | 8 | – | 245 docs | General | – | EN |
+| VM2E2 | 2021 | Text+Video | 16 | – | 860 video-article pairs | General | – | EN |
+| VOA News | 2022 | Text+Image | 187 | – | 106,875 image-caption pairs | General | – | EN |
+| SpeechEE | 2024 | Audio | – | – | 54,825 samples | Multi-domain | – | EN / ZH |
+| MUIE | 2024 | Text+Image+Audio+Video | – | – | 3,000 samples | General | – | EN |
+| CMMEvent | 2025 | Text+Image | 13 | 34 | 5,184 docs | General | – | ZH |
+| imSitu-MEE | 2026 | Text+Image | 8 | – | – | General | – | EN |
+
+**Abbreviations:** EN = English; ZH = Chinese; AR = Arabic; ES = Spanish.
 
 ## 🧠 Neural Methods
 

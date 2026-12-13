@@ -14,12 +14,24 @@ A curated and continuously updated collection of papers, datasets, benchmarks, o
 
 If you find this repository helpful, please consider giving it a ⭐!
 
-
 ## 📖 Introduction
 
-Event Extraction (EE) aims to identify and extract structured
-event information from unstructured data, including event triggers,
+Event Extraction (EE) aims to identify and extract structured event
+information from unstructured data, including event triggers,
 event types, event arguments, and argument roles.
+
+Over the past decades, EE has evolved from rule-based and statistical
+methods to neural methods and, more recently, large language model
+(LLM)-based approaches. The following figure illustrates the key
+milestones in the evolution of event extraction.
+
+<p align="center">
+  <img src="./assets/ee-timeline.png" width="95%" alt="Milestones in the Evolution of Event Extraction">
+</p>
+
+<p align="center">
+  <em>Milestones in the Evolution of Event Extraction</em>
+</p>
 
 This repository provides a systematic organization of research
 on event extraction from the perspectives of modeling paradigms,

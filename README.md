@@ -1,6 +1,6 @@
-# Awesome-Event-Extraction
-A comprehensive and continuously updated collection of papers, datasets, benchmarks, and resources for Event Extraction.
-# Awesome Event Extraction
+<h1 align="center">Awesome Event Extraction</h1>
+
+<div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
@@ -8,12 +8,12 @@ A comprehensive and continuously updated collection of papers, datasets, benchma
 ![GitHub forks](https://img.shields.io/github/forks/Tracyyytao/Awesome-Event-Extraction)
 ![GitHub last commit](https://img.shields.io/github/last-commit/Tracyyytao/Awesome-Event-Extraction)
 
-A curated and continuously updated collection of papers, datasets,
-benchmarks, and resources for **Event Extraction (EE)**, covering
-the evolution from neural methods to large language model
-(LLM)-based approaches.
+</div>
+
+A curated and continuously updated collection of papers, datasets, benchmarks, open-source implementations, and other resources for **Event Extraction (EE)**.
 
 If you find this repository helpful, please consider giving it a ⭐!
+
 
 ## 📖 Introduction
 

@@ -160,7 +160,35 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Cross-Lingual Event Extraction
 
-### Multimodal Event Extraction
+### Multimodal EE Papers
+
+#### 1. Text-dominant Methods
+
+- **2017** — [Improving Event Extraction via Multimodal Integration](https://doi.org/10.1145/3123266.3123294). *ACM Multimedia 2017*.
+
+#### 2. Cross-modal Joint Modeling
+
+- **2022** — [Multimedia Event Extraction From News With a Unified Contrastive Learning Framework](https://doi.org/10.1145/3503161.3548132). *ACM Multimedia 2022*. [[Code](https://github.com/jianliu-ml/Multimedia-EE)]
+
+- **2023** — [Cross-Modal Contrastive Learning for Event Extraction](https://doi.org/10.1007/978-3-031-30675-4_51). *DASFAA 2023*.
+
+- **2023** — [Training Multimedia Event Extraction With Generated Images and Captions](https://doi.org/10.1145/3581783.3612526). *ACM Multimedia 2023*.
+
+- **2025** — [Cross-modal Multi-task Learning for Multimedia Event Extraction](https://doi.org/10.1609/AAAI.V39I11.33246). *AAAI 2025*.
+
+- **2025** — [MGFSG-EE: A Method based on Multi-grained Fusion and Scene Graph Enhancement for Event Extraction](https://doi.org/10.1145/3746252.3761235). *CIKM 2025*.
+
+- **2026** — [RMPT: Retrieval-based Multimodal Prompt Tuning for Event Detection](https://doi.org/10.1016/j.patcog.2025.112538). *Pattern Recognition 2026*.
+
+#### 3. Structure and Template-driven Methods
+
+- **2024** — [MMUTF: Multimodal Multimedia Event Argument Extraction with Unified Template Filling](https://aclanthology.org/2024.findings-emnlp.381/). *Findings of EMNLP 2024*. [[Code](https://github.com/seebergerph/MMUTF)]
+
+- **2025** — [Cross-modal Event Extraction via Visual Event Grounding and Semantic Relation Filling](https://doi.org/10.1016/j.ipm.2024.104027). *Information Processing & Management 2025*.
+
+#### 4. Other Approaches
+
+- **2025** — [Multimedia Event Extraction with LLM Knowledge Editing](https://aclanthology.org/2025.emnlp-main.205/). *EMNLP 2025*.
 
 ## 🔭 Future Directions
 

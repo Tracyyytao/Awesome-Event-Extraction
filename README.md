@@ -143,10 +143,22 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 - **2020** — [Exploring Disorder-Aware Attention for Clinical Event Extraction](https://doi.org/10.1145/3372328). *ACM TOMM 2020*. [[PDF](https://doi.org/10.1145/3372328)]
 
 - **2020** — [Semi-supervised New Event Type Induction and Event Detection](https://aclanthology.org/2020.emnlp-main.53/). *EMNLP 2020*. [[PDF](https://aclanthology.org/2020.emnlp-main.53.pdf)] [[Code](https://github.com/wilburOne/SSVQVAE)]
-- - **2020** — [LSTM-Based End-to-End Framework for Biomedical Event Extraction](https://doi.org/10.1109/TCBB.2019.2916346). *IEEE/ACM Transactions on Computational Biology and Bioinformatics, 17(6), 2020*. [[PDF](https://doi.org/10.1109/TCBB.2019.2916346)] [[Code](https://github.com/deardelia/LSTM-based-end-to-end-for-biomedical-event-extraction)]
+- **2020** — [LSTM-Based End-to-End Framework for Biomedical Event Extraction](https://doi.org/10.1109/TCBB.2019.2916346). *IEEE/ACM Transactions on Computational Biology and Bioinformatics, 17(6), 2020*. [[PDF](https://doi.org/10.1109/TCBB.2019.2916346)] [[Code](https://github.com/deardelia/LSTM-based-end-to-end-for-biomedical-event-extraction)]
 
 
 ### Sequence Labeling-based Methods
+
+- **2020** — [Biomedical Event Extraction as Sequence Labeling](https://aclanthology.org/2020.emnlp-main.431/). *EMNLP 2020*. [[PDF](https://aclanthology.org/2020.emnlp-main.431.pdf)]
+
+- **2021** — [Modeling Document-Level Context for Event Detection via Important Context Selection](https://aclanthology.org/2021.emnlp-main.439/). *EMNLP 2021*. [[PDF](https://aclanthology.org/2021.emnlp-main.439.pdf)]
+
+- **2022** — [Explicit Role Interaction Network for Event Argument Extraction](https://aclanthology.org/2022.findings-emnlp.254/). *Findings of EMNLP 2022*. [[PDF](https://aclanthology.org/2022.findings-emnlp.254.pdf)]
+
+- **2022** — [Chinese Event Extraction via Graph Attention Network](https://doi.org/10.1145/3494533). *ACM Transactions on Asian and Low-Resource Language Information Processing, 21(4), 2022*.
+
+- **2022** — [Balancing Precision and Recall for Neural Biomedical Event Extraction](https://doi.org/10.1109/TASLP.2022.3161146). *IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 2022*. [[Code](https://github.com/appleml/event_extraction)]
+
+- **2024** — [Enhancing Chinese Event Extraction with Event Trigger Structures](https://doi.org/10.1145/3663567). *ACM Transactions on Asian and Low-Resource Language Information Processing, 23(7), 2024*.
 
 ### Span-based Methods
 

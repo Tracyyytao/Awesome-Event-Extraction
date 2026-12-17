@@ -132,6 +132,18 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Classification-based Methods
 
+- **2015** — [Event Extraction via Dynamic Multi-Pooling Convolutional Neural Networks](https://aclanthology.org/P15-1017/). *ACL-IJCNLP 2015*. [[PDF](https://aclanthology.org/P15-1017.pdf)]
+
+- **2015** — [Event Detection and Domain Adaptation with Convolutional Neural Networks](https://aclanthology.org/P15-2060/). *ACL-IJCNLP 2015*. [[PDF](https://aclanthology.org/P15-2060.pdf)]
+
+- **2016** — [Joint Event Extraction via Recurrent Neural Networks](https://aclanthology.org/N16-1034/). *NAACL-HLT 2016*. [[PDF](https://aclanthology.org/N16-1034.pdf)]
+
+- **2019** — [Distilling Discrimination and Generalization Knowledge for Event Detection via Δ-Representation Learning](https://aclanthology.org/P19-1429/). *ACL 2019*. [[PDF](https://aclanthology.org/P19-1429.pdf)]
+
+- **2020** — [Exploring Disorder-Aware Attention for Clinical Event Extraction](https://doi.org/10.1145/3372328). *ACM TOMM 2020*. [[PDF](https://doi.org/10.1145/3372328)]
+
+- **2020** — [Semi-supervised New Event Type Induction and Event Detection](https://aclanthology.org/2020.emnlp-main.53/). *EMNLP 2020*. [[PDF](https://aclanthology.org/2020.emnlp-main.53.pdf)] [[Code](https://github.com/wilburOne/SSVQVAE)]
+
 ### Sequence Labeling-based Methods
 
 ### Span-based Methods

@@ -162,6 +162,18 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Span-based Methods
 
+- **2020** — [A Two-Step Approach for Implicit Event Argument Detection](https://aclanthology.org/2020.acl-main.667/). *ACL 2020*. [[PDF](https://aclanthology.org/2020.acl-main.667.pdf)]
+
+- **2022** — [A Two-Stream AMR-enhanced Model for Document-level Event Argument Extraction](https://aclanthology.org/2022.naacl-main.370/). *NAACL 2022*. [[PDF](https://aclanthology.org/2022.naacl-main.370.pdf)] [[Code](https://github.com/PKUnlp-icler/TSAR)]
+
+- **2023** — [Enhancing Document-level Event Argument Extraction with Contextual Clues and Role Relevance](https://aclanthology.org/2023.findings-acl.817/). *Findings of ACL 2023*. [[PDF](https://aclanthology.org/2023.findings-acl.817.pdf)]
+
+- **2024** — [Span-based Few-shot Event Detection via Aligning External Knowledge](https://doi.org/10.1016/j.neunet.2024.106327). *Neural Networks, 176, 106327 (2024)*. [[Code & Data](https://github.com/rickltt/FewShot_ED)]
+
+- **2025** — [Event Pattern-Instance Graph: A Multi-Round Role Representation Learning Strategy for Document-Level Event Argument Extraction](https://aclanthology.org/2025.findings-acl.94/). *Findings of ACL 2025*. [[PDF](https://aclanthology.org/2025.findings-acl.94.pdf)]
+
+- **2026** — [Document-level Event Argument Extraction by Leveraging Span Boundaries and Argument Dependencies](https://doi.org/10.1016/j.neucom.2025.132127). *Neurocomputing, 664, 132127 (2026)*.
+
 ### MRC-based Methods
 
 ### Generation-based Methods

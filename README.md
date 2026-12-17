@@ -176,6 +176,18 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### MRC-based Methods
 
+- **2020** — [Event Extraction as Machine Reading Comprehension](https://aclanthology.org/2020.emnlp-main.128/). *EMNLP 2020*. [[PDF](https://aclanthology.org/2020.emnlp-main.128.pdf)] [[Code](https://github.com/jianliu-ml/EEasMRC)]
+
+- **2020** — [Event Extraction by Answering (Almost) Natural Questions](https://aclanthology.org/2020.emnlp-main.49/). *EMNLP 2020*. [[PDF](https://aclanthology.org/2020.emnlp-main.49.pdf)] [[Code](https://github.com/xinyadu/eeqa)]
+
+- **2021** — [Trigger is Not Sufficient: Exploiting Frame-aware Knowledge for Implicit Event Argument Extraction](https://aclanthology.org/2021.acl-long.360/). *ACL-IJCNLP 2021*.
+
+- **2022** — [Reinforcement Learning-Based Dialogue Guided Event Extraction to Exploit Argument Relations](https://doi.org/10.1109/TASLP.2021.3138670). *IEEE/ACM TASLP 2022*.
+
+- **2023** — [Event Extraction as Question Generation and Answering](https://aclanthology.org/2023.acl-short.143/). *ACL 2023*. [[PDF](https://aclanthology.org/2023.acl-short.143.pdf)] [[Code](https://github.com/dataminr-ai/Event-Extraction-as-Question-Generation-and-Answering)]
+
+- **2024** — [Event Extraction as Machine Reading Comprehension with Question-Context Bridging](https://doi.org/10.1016/j.knosys.2024.112041). *Knowledge-Based Systems, 299, 112041 (2024)*. [[Paper](https://www.sciencedirect.com/science/article/pii/S0950705124006750)]
+
 ### Generation-based Methods
 
 ## 🤖 LLM-based Approaches

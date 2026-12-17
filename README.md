@@ -143,6 +143,8 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 - **2020** — [Exploring Disorder-Aware Attention for Clinical Event Extraction](https://doi.org/10.1145/3372328). *ACM TOMM 2020*. [[PDF](https://doi.org/10.1145/3372328)]
 
 - **2020** — [Semi-supervised New Event Type Induction and Event Detection](https://aclanthology.org/2020.emnlp-main.53/). *EMNLP 2020*. [[PDF](https://aclanthology.org/2020.emnlp-main.53.pdf)] [[Code](https://github.com/wilburOne/SSVQVAE)]
+- - **2020** — [LSTM-Based End-to-End Framework for Biomedical Event Extraction](https://doi.org/10.1109/TCBB.2019.2916346). *IEEE/ACM Transactions on Computational Biology and Bioinformatics, 17(6), 2020*. [[PDF](https://doi.org/10.1109/TCBB.2019.2916346)] [[Code](https://github.com/deardelia/LSTM-based-end-to-end-for-biomedical-event-extraction)]
+
 
 ### Sequence Labeling-based Methods
 

@@ -228,6 +228,18 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Fine-tuning-based Approaches
 
+- **2024** — [Improving Event Definition Following For Zero-Shot Event Detection](https://aclanthology.org/2024.acl-long.157/). *ACL 2024*. [[PDF](https://aclanthology.org/2024.acl-long.157.pdf)] [[Code & Data](https://zefan-cai.github.io/research/zeroed/)]
+
+- **2024** — [Towards Better Question Generation in QA-based Event Extraction](https://aclanthology.org/2024.findings-acl.535/). *Findings of ACL 2024*. [[PDF](https://aclanthology.org/2024.findings-acl.535.pdf)] [[Code](https://github.com/Rcrossmeister/RLQG)]
+
+- **2025** — [Event Extraction Based on Self-Data Augmentation with Large Language Models](https://doi.org/10.1007/s12293-025-00436-8). *Memetic Computing, 17, 2025*.
+
+- **2025** — [Instruction-Tuning LLMs for Event Extraction with Annotation Guidelines](https://aclanthology.org/2025.findings-acl.677/). *Findings of ACL 2025*. [[PDF](https://aclanthology.org/2025.findings-acl.677.pdf)]
+
+- **2026** — [HTMR: Hybrid Token Masking Reinforcement Learning with Verifiable Rewards for Event Argument Extraction with Multi-Perspective Reasoning](https://aclanthology.org/2026.acl-long.910/). *ACL 2026*. [[PDF](https://aclanthology.org/2026.acl-long.910.pdf)] [[Code](https://github.com/York-Gold/HTMR-EAE)]
+
+- **2026** — [EAGER: Enhancing Generative Event Extraction via Reinforcement Learning with Verifiable Rewards](https://aclanthology.org/2026.findings-emnlp.1302/). *Findings of EMNLP 2026*. [[PDF](https://aclanthology.org/2026.findings-emnlp.1302.pdf)]
+
 ### Knowledge-augmented Approaches
 
 ### Reasoning & Agent-based Approaches

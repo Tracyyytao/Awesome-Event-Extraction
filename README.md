@@ -242,6 +242,30 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Knowledge-augmented Approaches
 
+- **2024** — [Is a Large Language Model a Good Annotator for Event Extraction?](https://ojs.aaai.org/index.php/AAAI/article/download/29730/31254). *AAAI 2024*. [[PDF](https://ojs.aaai.org/index.php/AAAI/article/download/29730/31254)]
+
+- **2024** — [STAR: Boosting Low-Resource Information Extraction by Structure-to-Text Data Generation with Large Language Models](https://arxiv.org/abs/2305.15090). *AAAI 2024*. [[PDF](https://arxiv.org/pdf/2305.15090)]
+
+- **2024** — [CEAN: Contrastive Event Aggregation Network with LLM-based Augmentation for Event Extraction](https://aclanthology.org/2024.eacl-long.19/). *EACL 2024*. [[PDF](https://aclanthology.org/2024.eacl-long.19.pdf)]
+
+- **2024** — [Collaborate SLM and LLM with Latent Answers for Event Detection](https://www.sciencedirect.com/science/article/pii/S0950705124013182). *Knowledge-Based Systems, 305, 112684 (2024)*.
+
+- **2024** — [EE-LCE: An Event Extraction Framework Based on LLM-Generated CoT Explanation](https://scholar.google.com/scholar?q=EE-LCE+An+Event+Extraction+Framework+Based+on+LLM-Generated+CoT+Explanation).
+
+- **2024** — [LC4EE: LLMs as Good Corrector for Event Extraction](https://aclanthology.org/2024.findings-acl.715/). *Findings of ACL 2024*. [[PDF](https://aclanthology.org/2024.findings-acl.715.pdf)]
+
+- **2024** — [Thinking about How to Extract: Energizing LLMs' Emergence Capabilities for Document-level Event Argument Extraction](https://aclanthology.org/2024.findings-acl.328/). *Findings of ACL 2024*. [[PDF](https://aclanthology.org/2024.findings-acl.328.pdf)]
+
+- **2024** — [Decompose, Enrich, and Extract! Schema-aware Event Extraction using LLMs](https://arxiv.org/abs/2406.01045). *Information Fusion 2024*. [[IEEE Paper](https://ieeexplore.ieee.org/document/10706385)]
+
+- **2025** — [Adaptive Schema-aware Event Extraction with Retrieval-Augmented Generation](https://aclanthology.org/2025.findings-emnlp.419/). *Findings of EMNLP 2025*. [[PDF](https://aclanthology.org/2025.findings-emnlp.419.pdf)]
+
+- **2025** — [Towards Event Extraction with Massive Types: LLM-based Collaborative Annotation and Partitioning Extraction](https://aclanthology.org/2025.emnlp-main.1743/). *EMNLP 2025*. [[PDF](https://aclanthology.org/2025.emnlp-main.1743.pdf)]
+
+- **2026** — [LAMPEAE: LLM-Augmented Manifold Probing for Adaptive Event Argument Extraction](https://aclanthology.org/2026.emnlp-main.105/). *EMNLP 2026*. [[PDF](https://aclanthology.org/2026.emnlp-main.105.pdf)]
+
+- **2026** — [Bring Order to the Jumbled Input: Layered Attention for Large Language Model Based Event Argument Extraction](https://www.sciencedirect.com/science/article/pii/S095219762503430X). *Engineering Applications of Artificial Intelligence, 165, 113399 (2026)*.
+
 ### Reasoning & Agent-based Approaches
 
 ## 🎯 Challenges

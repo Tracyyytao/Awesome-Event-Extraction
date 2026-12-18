@@ -190,6 +190,22 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Generation-based Methods
 
+- **2021** — [Text2Event: Controllable Sequence-to-Structure Generation for End-to-end Event Extraction](https://aclanthology.org/2021.acl-long.217/). *ACL-IJCNLP 2021*. [[PDF](https://aclanthology.org/2021.acl-long.217.pdf)] [[Code](https://github.com/luyaojie/text2event)]
+
+- **2022** — [DEGREE: A Data-Efficient Generation-Based Event Extraction Model](https://aclanthology.org/2022.naacl-main.138/). *NAACL 2022*. [[PDF](https://aclanthology.org/2022.naacl-main.138.pdf)]
+
+- **2022** — [Dynamic Prefix-Tuning for Generative Template-based Event Extraction](https://aclanthology.org/2022.acl-long.358/). *ACL 2022*. [[PDF](https://aclanthology.org/2022.acl-long.358.pdf)]
+
+- **2023** — [KC-GEE: Knowledge-Based Conditioning for Generative Event Extraction](https://doi.org/10.1007/s11280-023-01216-5). *World Wide Web, 26, 3983–3999 (2023)*. [[Paper](https://link.springer.com/article/10.1007/s11280-023-01216-5)]
+
+- **2023** — [AMPERE: AMR-Aware Prefix for Generation-Based Event Argument Extraction Model](https://aclanthology.org/2023.acl-long.615/). *ACL 2023*. [[PDF](https://aclanthology.org/2023.acl-long.615.pdf)]
+
+- **2023** — [DICE: Data-Efficient Clinical Event Extraction with Generative Models](https://aclanthology.org/2023.acl-long.886/). *ACL 2023*. [[PDF](https://aclanthology.org/2023.acl-long.886.pdf)]
+
+- **2024** — [Generative Biomedical Event Extraction With Constrained Decoding Strategy](https://doi.org/10.1109/TCBB.2024.3480088). *IEEE/ACM Transactions on Computational Biology and Bioinformatics, 21(6), 2471–2484 (2024)*. [[Paper](https://ieeexplore.ieee.org/document/10716286)]
+
+- **2025** — [Multi-hierarchical Error-aware Contrastive Learning for Event Argument Extraction](https://doi.org/10.1016/j.knosys.2024.112889). *Knowledge-Based Systems, 309, 112889 (2025)*. [[Paper](https://www.sciencedirect.com/science/article/pii/S0950705124015235)]
+
 ## 🤖 LLM-based Approaches
 
 ### Prompt-based Approaches

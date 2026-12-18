@@ -210,6 +210,22 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Prompt-based Approaches
 
+- **2023** — [ChatIE: Zero-Shot Information Extraction via Chatting with ChatGPT](https://arxiv.org/abs/2302.10205). *arXiv 2023*. [[Code](https://github.com/cocacola-lab/ChatIE)]
+
+- **2023** — [Code4Struct: Code Generation for Few-Shot Event Structure Prediction](https://aclanthology.org/2023.acl-long.202/). *ACL 2023*. [[PDF](https://aclanthology.org/2023.acl-long.202.pdf)]
+
+- **2024** — [TISE: A Tripartite In-context Selection Method for Event Argument Extraction](https://aclanthology.org/2024.naacl-long.101/). *NAACL 2024*. [[PDF](https://aclanthology.org/2024.naacl-long.101.pdf)]
+
+- **2024** — [LLMs Learn Task Heuristics from Demonstrations: A Heuristic-Driven Prompting Strategy for Document-Level Event Argument Extraction](https://aclanthology.org/2024.acl-long.647/). *ACL 2024*. [[PDF](https://aclanthology.org/2024.acl-long.647.pdf)] [[Code](https://github.com/hzzhou01/HD-LoA-Prompting)]
+
+- **2024** — [ULTRA: Unleash LLMs' Potential for Event Argument Extraction through Hierarchical Modeling and Pair-wise Self-Refinement](https://aclanthology.org/2024.findings-acl.487/). *Findings of ACL 2024*. [[PDF](https://aclanthology.org/2024.findings-acl.487.pdf)]
+
+- **2025** — [Automatic Prompt Design via Particle Swarm Optimization Driven LLM for Efficient Medical Information Extraction](https://doi.org/10.1016/j.swevo.2025.101922). *Swarm and Evolutionary Computation, 95, 101922 (2025)*. [[Paper](https://www.sciencedirect.com/science/article/pii/S221065022500080X)]
+
+- **2025** — [A Large Language Model-enhanced Argument Extraction and Clustering Model for Urban Hotspot Event Detection Using Crowdsourced Data](https://doi.org/10.1016/j.eswa.2025.128760). *Expert Systems with Applications, 293, 128760 (2025)*.
+
+- **2025** — [Document-level Event Extraction from Italian Crime News Using Minimal Data](https://doi.org/10.1016/j.knosys.2025.113386). *Knowledge-Based Systems, 317, 113386 (2025)*. [[Dataset](https://github.com/federicarollo/Italian-Crime-News)] [[Code & Prompts](https://github.com/federicarollo/Document-Level-Event-Extraction)]
+
 ### Fine-tuning-based Approaches
 
 ### Knowledge-augmented Approaches

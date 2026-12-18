@@ -268,6 +268,18 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Reasoning & Agent-based Approaches
 
+- **2024** — [Debate as Optimization: Adaptive Conformal Prediction and Diverse Retrieval for Event Extraction](https://aclanthology.org/2024.findings-emnlp.958/). *Findings of EMNLP 2024*. [[PDF](https://aclanthology.org/2024.findings-emnlp.958.pdf)] [[Code](https://github.com/VT-NLP/DAO-EE)]
+
+- **2025** — [ToP: a Structured Pathway for Document-level Information Extraction with Large Language Models](https://doi.org/10.1109/IJCNN64981.2025.11227926). *IJCNN 2025*.
+
+- **2025** — [DiCoRe: Enhancing Zero-shot Event Detection via Divergent-Convergent LLM Reasoning](https://aclanthology.org/2025.emnlp-main.1038/). *EMNLP 2025*. [[PDF](https://aclanthology.org/2025.emnlp-main.1038.pdf)]
+
+- **2025** — [REAR: Reinforced Reasoning Optimization for Event Argument Extraction with Relation-Aware Support](https://aclanthology.org/2025.findings-emnlp.421/). *Findings of EMNLP 2025*. [[PDF](https://aclanthology.org/2025.findings-emnlp.421.pdf)] [[Code](https://github.com/jwluo-ai/REAR)]
+
+- **2025** — [Reflective Agreement: Combining Self-Mixture of Agents with a Sequence Tagger for Robust Event Extraction](https://aclanthology.org/2025.emnlp-main.1550/). *EMNLP 2025*. [[PDF](https://aclanthology.org/2025.emnlp-main.1550.pdf)]
+
+- **2026** — [Extracting Events Like Code: A Multi-Agent Programming Framework for Zero-Shot Event Extraction](https://ojs.aaai.org/index.php/AAAI/article/view/40346). *AAAI 2026*. [[PDF](https://ojs.aaai.org/index.php/AAAI/article/download/40346/44307)] [[Code](https://github.com/UESTC-GQJ/AEC)]
+
 ## 🎯 Challenges
 
 ### Document-Level Event Extraction

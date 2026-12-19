@@ -26,7 +26,7 @@ methods to neural methods and, more recently, large language model
 milestones in the evolution of event extraction.
 
 <p align="center">
-  <img src="./assets/ee-timeline.png" width="95%" alt="Milestones in the Evolution of Event Extraction">
+  <img src="./assets/timeline.png" width="95%" alt="Milestones in the Evolution of Event Extraction">
 </p>
 
 <p align="center">

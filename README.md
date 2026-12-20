@@ -340,6 +340,24 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Cross-Lingual Event Extraction
 
+- **2018** — [Event Detection via Gated Multilingual Attention Mechanism](https://ojs.aaai.org/index.php/AAAI/article/view/11919). *AAAI 2018*. [[PDF](https://ojs.aaai.org/index.php/AAAI/article/download/11919/11778)]
+
+- **2019** — [Neural Cross-Lingual Event Detection with Minimal Parallel Resources](https://aclanthology.org/D19-1068/). *EMNLP-IJCNLP 2019*. [[PDF](https://aclanthology.org/D19-1068.pdf)]
+
+- **2022** — [Multilingual Generative Language Models for Zero-Shot Cross-Lingual Event Argument Extraction](https://aclanthology.org/2022.acl-long.318/). *ACL 2022*. [[PDF](https://aclanthology.org/2022.acl-long.318.pdf)]
+
+- **2022** — [Translation-Based Implicit Annotation Projection for Zero-Shot Cross-Lingual Event Argument Extraction](https://doi.org/10.1145/3477495.3531808). *SIGIR 2022*. [[Paper](https://dl.acm.org/doi/10.1145/3477495.3531808)]
+
+- **2023** — [Zero-Shot Cross-Lingual Event Argument Extraction with Language-Oriented Prefix-Tuning](https://ojs.aaai.org/index.php/AAAI/article/view/26482). *AAAI 2023*. [[PDF](https://ojs.aaai.org/index.php/AAAI/article/download/26482/26254)]
+
+- **2023** — [Bridging the Gap between Native Text and Translated Text through Adversarial Learning: A Case Study on Cross-Lingual Event Extraction](https://aclanthology.org/2023.findings-eacl.57/). *Findings of EACL 2023*. [[PDF](https://aclanthology.org/2023.findings-eacl.57.pdf)] [[Code](https://github.com/Perfec-Yu/CrossIE)]
+
+- **2024** — [SPEED++: A Multilingual Event Extraction Framework for Epidemic Prediction and Preparedness](https://aclanthology.org/2024.emnlp-main.720/). *EMNLP 2024*. [[PDF](https://aclanthology.org/2024.emnlp-main.720.pdf)]
+
+- **2024** — [Event Extraction in Basque: Typologically Motivated Cross-Lingual Transfer-Learning Analysis](https://aclanthology.org/2024.lrec-main.568/). *LREC-COLING 2024*. [[PDF](https://aclanthology.org/2024.lrec-main.568.pdf)] [[Code & Data](https://github.com/ixa-ehu/EusIE)]
+
+- **2024** — [A Syntax-enhanced Parameter Generation Network for Multi-source Cross-lingual Event Extraction](https://doi.org/10.1016/j.knosys.2024.111585). *Knowledge-Based Systems, 292, 111585 (2024)*.
+
 ### Multimodal EE Papers
 
 #### 1. Text-dominant Methods

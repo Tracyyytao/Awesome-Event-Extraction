@@ -320,6 +320,24 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Low-Resource Event Extraction
 
+- **2018** — [Zero-Shot Transfer Learning for Event Extraction](https://aclanthology.org/P18-1201/). *ACL 2018*. [[PDF](https://aclanthology.org/P18-1201.pdf)] [[Code](https://github.com/wilburOne/ZeroShotEvent)]
+
+- **2020** — [Exploiting the Matching Information in the Support Set for Few Shot Event Classification](https://doi.org/10.1007/978-3-030-47436-2_18). *PAKDD 2020*.
+
+- **2022** — [Learning Event Extraction From a Few Guideline Examples](https://doi.org/10.1109/TASLP.2022.3202123). *IEEE/ACM Transactions on Audio, Speech, and Language Processing, 30, 2955–2967 (2022)*. [[Code](https://github.com/Raising-hrx/Few-Example-Event-Extraction)]
+
+- **2023** — [Knowledge-Aware Few Shot Learning for Event Detection from Short Texts](https://doi.org/10.1109/ICASSP49357.2023.10095891). *ICASSP 2023*.
+
+- **2023** — [Zero- and Few-Shot Event Detection via Prompt-Based Meta Learning](https://aclanthology.org/2023.acl-long.440/). *ACL 2023*. [[PDF](https://aclanthology.org/2023.acl-long.440.pdf)]
+
+- **2024** — [KeyEE: Enhancing Low-Resource Generative Event Extraction with Auxiliary Keyword Sub-Prompt](https://doi.org/10.26599/BDMA.2023.9020036). *Big Data Mining and Analytics, 7(2), 547–560 (2024)*.
+
+- **2024** — [Targeted Augmentation for Low-Resource Event Extraction](https://aclanthology.org/2024.findings-naacl.275/). *Findings of NAACL 2024*. [[PDF](https://aclanthology.org/2024.findings-naacl.275.pdf)] [[Code](https://github.com/VT-NLP/TALOR-EE)]
+
+- **2025** — [SNaRe: Domain-aware Data Generation for Low-Resource Event Detection](https://aclanthology.org/2025.emnlp-main.1039/). *EMNLP 2025*. [[PDF](https://aclanthology.org/2025.emnlp-main.1039.pdf)] [[Code](https://github.com/PlusLabNLP/SNaRe)]
+
+- **2026** — [Zero- and Few-Shot Chinese Cybersecurity Event Detection via Meta-Distillation Learning](https://doi.org/10.1016/j.ipm.2025.104344). *Information Processing & Management, 63, 104344 (2026)*. [[Code & Data](https://github.com/vegetable-edu/CCED)]
+
 ### Cross-Lingual Event Extraction
 
 ### Multimodal EE Papers

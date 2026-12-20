@@ -284,6 +284,28 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Document-Level Event Extraction
 
+- **2021** — [Document-level Event Extraction via Heterogeneous Graph-based Interaction Model with a Tracker](https://aclanthology.org/2021.acl-long.207/). *ACL-IJCNLP 2021*. [[PDF](https://aclanthology.org/2021.acl-long.207.pdf)] [[Code](https://github.com/RunxinXu/GIT)]
+
+- **2022** — [Document-Level Event Argument Extraction via Optimal Transport](https://aclanthology.org/2022.findings-acl.130/). *Findings of ACL 2022*. [[PDF](https://aclanthology.org/2022.findings-acl.130.pdf)]
+
+- **2023** — [Document-Level Event Argument Extraction With A Chain Reasoning Paradigm](https://aclanthology.org/2023.acl-long.534/). *ACL 2023*. [[PDF](https://aclanthology.org/2023.acl-long.534.pdf)]
+
+- **2024** — [Document-Level Event Extraction via Information Interaction Based on Event Relation and Argument Correlation](https://aclanthology.org/2024.lrec-main.459/). *LREC-COLING 2024*. [[PDF](https://aclanthology.org/2024.lrec-main.459.pdf)]
+
+- **2024** — [Token-Event-Role Structure-Based Multi-Channel Document-Level Event Extraction](https://doi.org/10.1145/3643885). *ACM Transactions on Information Systems, 42(4), 2024*.
+
+- **2024** — [Separation and Fusion: A Novel Multiple Token Linking Model for Event Argument Extraction](https://aclanthology.org/2024.naacl-long.361/). *NAACL 2024*. [[PDF](https://aclanthology.org/2024.naacl-long.361.pdf)]
+
+- **2024** — [Harvesting Events from Multiple Sources: Towards a Cross-Document Event Extraction Paradigm](https://aclanthology.org/2024.findings-acl.108/). *Findings of ACL 2024*. [[PDF](https://aclanthology.org/2024.findings-acl.108.pdf)] [[Code & Data](https://github.com/cooper12121/CLES)]
+
+- **2025** — [Soft Syntactic Reinforcement for Neural Event Extraction](https://aclanthology.org/2025.naacl-long.482/). *NAACL 2025*. [[PDF](https://aclanthology.org/2025.naacl-long.482.pdf)] [[Code](https://github.com/Anran971/sre-naacl25)]
+
+- **2025** — [A Two-Stage Model for Unified Sentence- and Document-Level Biomedical Event Extraction](https://doi.org/10.1016/j.engappai.2025.112001). *Engineering Applications of Artificial Intelligence, 161, 112001 (2025)*.
+
+- **2025** — [Multi-Document Event Extraction Using Large and Small Language Models](https://aclanthology.org/2025.emnlp-main.963/). *EMNLP 2025*. [[PDF](https://aclanthology.org/2025.emnlp-main.963.pdf)]
+
+- **2026** — [A Joint Learning Framework for Document-Level Event Extraction](https://doi.org/10.1109/TNNLS.2026.3678139). *IEEE Transactions on Neural Networks and Learning Systems, 37(10), 5559–5568 (2026)*.
+
 ### Open-Domain Event Extraction
 
 ### Low-Resource Event Extraction

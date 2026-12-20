@@ -308,6 +308,16 @@ This section summarizes representative datasets for Event Extraction (EE), cover
 
 ### Open-Domain Event Extraction
 
+- **2018** — [Open-Domain Event Detection using Distant Supervision](https://aclanthology.org/C18-1074/). *COLING 2018*. [[PDF](https://aclanthology.org/C18-1074.pdf)]
+
+- **2019** — [Open Domain Event Extraction Using Neural Latent Variable Models](https://aclanthology.org/P19-1276/). *ACL 2019*. [[PDF](https://aclanthology.org/P19-1276.pdf)]
+
+- **2020** — [Towards Open Domain Event Trigger Identification using Adversarial Domain Adaptation](https://aclanthology.org/2020.acl-main.677/). *ACL 2020*. [[PDF](https://aclanthology.org/2020.acl-main.677.pdf)] [[Code](https://github.com/aakanksha19/ODETTE)]
+
+- **2022** — [Title2Event: Benchmarking Open Event Extraction with a Large-scale Chinese Title Dataset](https://aclanthology.org/2022.emnlp-main.437/). *EMNLP 2022*. [[PDF](https://aclanthology.org/2022.emnlp-main.437.pdf)] [[Dataset & Code](https://open-event-hub.github.io/title2event/)]
+
+- **2023** — [A Multi-channel Hierarchical Graph Attention Network for Open Event Extraction](https://doi.org/10.1145/3528668). *ACM Transactions on Information Systems, 41(1), Article 20 (2023)*.
+
 ### Low-Resource Event Extraction
 
 ### Cross-Lingual Event Extraction
